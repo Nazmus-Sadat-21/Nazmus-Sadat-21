@@ -1,4 +1,4 @@
-<h1 align="center">Hi there 👋, I'm MD Nazmus Sadat</h1>
+<h1 align="center">Hi there 👋, I'm Md. Nazmus Sadat</h1>
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=nazmus-sadat-21&color=blueviolet&style=flat-square" alt="Profile Views" />
 </p>
