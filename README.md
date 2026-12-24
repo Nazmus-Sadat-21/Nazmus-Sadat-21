@@ -11,11 +11,15 @@
 ---
 
 ### 👨‍💻 About Me
+### Hi there, I'm Nazmus Sadat 👋
+
 - 🎓 Pursuing a **BSc in Computer Science & Engineering**
 - 🌱 Currently diving deep into **Next.js, NestJS, Express.js, MongoDB, PostgreSQL & .NET**
 - 💡 Passionate about building scalable **Web & Mobile Applications**
-- 🎯 Career Goal: To become a proficient **Full-Stack Developer** building impactful digital products
-- 📫 Reach out via email: **nazmussadat131@gmail.com**
+- 🎯 **Career Goal:** Becoming a proficient Full-Stack Developer building impactful digital products
+- 🌐 **Portfolio:** [nazmussadatprofile.vercel.app](https://nazmussadatprofile.vercel.app/)
+- 📫 **Email:** [nazmussadat131@gmail.com](mailto:nazmussadat131@gmail.com)
+
 
 ---
 
